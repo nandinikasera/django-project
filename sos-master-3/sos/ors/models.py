@@ -28,7 +28,7 @@ class User(DropdownItem, models.Model):
     def get_key(self):
         return self.id
 
-    def get_values(self):
+    def get_value(self):
         return f"{self.first_name} {self.last_name}"
 
     class Meta:
@@ -41,7 +41,7 @@ class Role(models.Model):
     def get_key(self):
         return self.id
 
-    def get_values(self):
+    def get_value(self):
         return self.name
 
     class Meta:

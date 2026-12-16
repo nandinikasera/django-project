@@ -67,7 +67,7 @@ class UserCtl(BaseCtl):
 
         if DataValidator.is_null(request.POST.get("roleId", '')) or request.POST.get("roleId") == "0":
             input_error['role_id'] = 'Role is required'
-        input_error['error'] = True
+            input_error['error'] = True
 
         return input_error['error']
 
